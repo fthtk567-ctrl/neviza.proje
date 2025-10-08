@@ -1,0 +1,252 @@
+.products-section {
+  padding: 50px 0;
+  background: var(--white);
+}
+
+.products-title {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: var(--turquoise-dark);
+  text-align: center;
+  margin-bottom: 50px;
+  letter-spacing: -0.5px;
+}
+
+.products-carousel {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  margin-bottom: 35px;
+}
+
+.carousel-arrow {
+  background: var(--turquoise);
+  border: none;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  font-size: 2rem;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(64, 224, 208, 0.3);
+}
+
+.carousel-arrow:hover:not(:disabled) {
+  background: var(--turquoise-dark);
+  transform: scale(1.1);
+  box-shadow: 0 6px 16px rgba(64, 224, 208, 0.4);
+}
+
+.carousel-arrow:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.products-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  flex: 1;
+}
+
+.product-card {
+  background: white;
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 24px rgba(64, 224, 208, 0.25);
+  border-color: var(--turquoise-light);
+}
+
+.product-image-wrapper {
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 24px;
+  padding: 20px;
+  transition: all 0.3s ease;
+}
+
+.product-card:hover .product-image-wrapper {
+  transform: scale(1.05);
+}
+
+.product-image-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.product-name {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--text-dark);
+  margin-bottom: 24px;
+  line-height: 1.3;
+}
+
+.product-btn {
+  background: var(--turquoise);
+  color: white;
+  border: none;
+  padding: 12px 36px;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  box-shadow: 0 4px 12px rgba(64, 224, 208, 0.3);
+}
+
+.product-btn:hover {
+  background: var(--turquoise-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(64, 224, 208, 0.4);
+}
+
+.carousel-dots {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 35px;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: rgba(64, 224, 208, 0.3);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.dot.active {
+  background: var(--turquoise);
+  transform: scale(1.3);
+  border-color: var(--turquoise-light);
+}
+
+.dot:hover {
+  background: var(--turquoise-light);
+}
+
+@media (max-width: 1200px) {
+  .products-title {
+    font-size: 2.3rem;
+  }
+
+  .products-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+  }
+
+  .carousel-arrow {
+    width: 48px;
+    height: 48px;
+  }
+}
+
+@media (max-width: 768px) {
+  .products-section {
+    padding: 35px 0;
+  }
+
+  .products-title {
+    font-size: 2rem;
+    margin-bottom: 35px;
+  }
+
+  .products-carousel {
+    gap: 15px;
+  }
+
+  .products-container {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .carousel-arrow {
+    width: 46px;
+    height: 46px;
+    font-size: 1.8rem;
+  }
+
+  .product-card {
+    padding: 25px;
+  }
+
+  .product-image-wrapper {
+    padding: 18px;
+  }
+
+  .product-name {
+    font-size: 1.35rem;
+  }
+
+  .product-btn {
+    padding: 11px 32px;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .products-title {
+    font-size: 1.7rem;
+    margin-bottom: 30px;
+  }
+
+  .carousel-arrow {
+    width: 42px;
+    height: 42px;
+    font-size: 1.5rem;
+  }
+
+  .product-card {
+    padding: 20px;
+  }
+
+  .product-image-wrapper {
+    padding: 15px;
+    margin-bottom: 20px;
+  }
+
+  .product-name {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+  }
+
+  .product-btn {
+    padding: 10px 28px;
+    font-size: 0.85rem;
+  }
+
+  .carousel-dots {
+    gap: 10px;
+    margin-top: 30px;
+  }
+
+  .dot {
+    width: 10px;
+    height: 10px;
+  }
+}
